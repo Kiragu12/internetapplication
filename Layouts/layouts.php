@@ -29,6 +29,7 @@ class Layouts {
                <div class="collapse navbar-collapse" id="navbarsExample05">
                   <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                      <li class="nav-item"> <a class="nav-link active" aria-current="page" href="./">Home</a> </li>
+                     <li class="nav-item"> <a class="nav-link" href="users_list.php">Users List</a> </li>
                      <li class="nav-item"> <a class="nav-link" href="signup.php">Sign Up</a> </li>
                      <li class="nav-item"> <a class="nav-link" href="signin.php">Sign In</a> </li>
 
